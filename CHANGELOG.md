@@ -13,6 +13,16 @@ else is a new major version. Before 1.0, while the project was **Experimental**,
 were possible in any release and were labelled as such. A change that alters the meaning of an
 existing field or event name has never been acceptable — a new name is introduced instead.
 
+## Unreleased
+
+### Changed
+
+- The website now counts page views with Matomo, run by Orchesta on its own server in Germany. It
+  is cookieless: nothing is stored on the visitor's device, IP addresses are shortened by two
+  bytes and visits are deleted after 25 months. Every locale's footer states this in place of the
+  former "no analytics" line. [ADR 0018](decisions/0018-cookieless-page-statistics.md) records the
+  change and amends the "no analytics" wording of ADR 0010.
+
 ## 1.0.0 - 2026-09-23
 
 Specification **`1.0`**. Repository `1.0.0`.

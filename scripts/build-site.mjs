@@ -208,6 +208,32 @@ function interpolate(template, values) {
   });
 }
 
+/**
+ * Page statistics: Matomo, run by Orchesta on its own server. Cookieless, so
+ * nothing is stored on the visitor's device. The site is static, so one page
+ * view per page load. `disableCookies` must stay first so not even the first
+ * request sets a cookie; requests go as POST so they count against connect-src
+ * rather than img-src should a content security policy be added. The footer
+ * text in every locale states this; keep them in step.
+ */
+const MATOMO_URL = "https://analytics.orchesta.io/";
+const MATOMO_SITE_ID = "5";
+const MATOMO_SNIPPET = `<script>
+      var _paq = (window._paq = window._paq || []);
+      _paq.push(["disableCookies"]);
+      _paq.push(["setTrackerUrl", "${MATOMO_URL}matomo.php"]);
+      _paq.push(["setSiteId", "${MATOMO_SITE_ID}"]);
+      _paq.push(["setRequestMethod", "POST"]);
+      _paq.push(["enableLinkTracking"]);
+      _paq.push(["trackPageView"]);
+      (function () {
+        var g = document.createElement("script");
+        g.async = true;
+        g.src = "${MATOMO_URL}matomo.js";
+        document.head.appendChild(g);
+      })();
+    </script>`;
+
 function renderIndex(locale) {
   const s = LOCALES.get(locale);
   const alternates = [...LOCALES.entries()]
@@ -264,6 +290,7 @@ ${alternates}
       .lang { float: right; margin-top: .5rem; color: var(--muted); font-size: .875rem; }
       .lang strong { color: var(--fg); }
     </style>
+    ${MATOMO_SNIPPET}
   </head>
   <body>
     <main>
@@ -362,6 +389,7 @@ ${profiles
           · Apache License 2.0
         </p>
         <p>${s.footerGenerated}</p>
+        <p>${s.footerStatistics}</p>
       </footer>
     </main>
   </body>

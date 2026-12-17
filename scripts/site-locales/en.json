@@ -31,5 +31,6 @@
   "notTitle": "What it is not",
   "not": "Not a log storage backend, a database, a SIEM, a GRC platform, a policy engine or an authorization system. Not a replacement for OpenTelemetry, CloudEvents, ECS, OCSF, CADF or OSCAL. It composes with them.",
   "footerSource": "Source, specification and conformance tooling:",
-  "footerGenerated": "This site is generated from the repository. No analytics, no cookies, no tracking."
+  "footerGenerated": "This site is generated from the repository. No cookies.",
+  "footerStatistics": "Page statistics are counted with Matomo, run by Orchesta on its own server in Germany. It sets no cookie and stores nothing on your device. Your IP address is shortened by two bytes and visits are deleted after 25 months. The basis is our legitimate interest in knowing which pages are read."
 }
