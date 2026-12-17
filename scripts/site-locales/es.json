@@ -32,5 +32,5 @@
   "not": "OpenAuditModel no es un sistema de almacenamiento de logs, ni una base de datos, ni un SIEM, ni una plataforma GRC, ni un motor de políticas, ni un sistema de autorización. No sustituye a OpenTelemetry, CloudEvents, ECS, OCSF, CADF ni OSCAL; trabaja junto a ellos.",
   "footerSource": "Código fuente, especificación y herramientas de conformidad:",
   "footerGenerated": "Este sitio se genera a partir del repositorio. No hay cookies.",
-  "footerStatistics": "Las estadísticas de páginas se cuentan con Matomo, que Orchesta aloja en su propio servidor en Alemania. No instala ninguna cookie ni guarda nada en su dispositivo. Su dirección IP se acorta en dos bytes y las visitas se eliminan a los 25 meses. La base jurídica es nuestro interés legítimo en saber qué páginas se leen."
+  "footerStatistics": "Las estadísticas de páginas se cuentan con Matomo, que Orchesta aloja en su propio servidor en Alemania. No instala ninguna cookie ni guarda nada en su dispositivo. Su dirección IP completa se guarda para distinguir a los visitantes y estimar el país y la ciudad con una base de datos local; las visitas se eliminan a los 25 meses. La base jurídica es nuestro interés legítimo en saber qué páginas se leen."
 }

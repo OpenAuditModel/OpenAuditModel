@@ -18,10 +18,14 @@ existing field or event name has never been acceptable — a new name is introdu
 ### Changed
 
 - The website now counts page views with Matomo, run by Orchesta on its own server in Germany. It
-  is cookieless: nothing is stored on the visitor's device, IP addresses are shortened by two
-  bytes and visits are deleted after 25 months. Every locale's footer states this in place of the
+  is cookieless: nothing is stored on the visitor's device, IP addresses are stored in full (see
+  below) and visits are deleted after 25 months. Every locale's footer states this in place of the
   former "no analytics" line. [ADR 0018](decisions/0018-cookieless-page-statistics.md) records the
   change and amends the "no analytics" wording of ADR 0010.
+- The statistics server stores the full IP address of a visitor, to tell visitors apart and to
+  estimate country and city from a local database. Visits are still deleted after 25 months, the
+  tracker is still cookieless and every locale's footer says so.
+  [ADR 0019](decisions/0019-full-ip-address-in-page-statistics.md) amends ADR 0018.
 
 ## 1.0.0 - 2026-09-23
 

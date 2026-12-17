@@ -210,7 +210,8 @@ function interpolate(template, values) {
 
 /**
  * Page statistics: Matomo, run by Orchesta on its own server. Cookieless, so
- * nothing is stored on the visitor's device. The site is static, so one page
+ * nothing is stored on the visitor's device (the site has no consent banner, so
+ * it stays cookieless; the server stores the full IP, ADR 0019). The site is static, so one page
  * view per page load. `disableCookies` must stay first so not even the first
  * request sets a cookie; requests go as POST so they count against connect-src
  * rather than img-src should a content security policy be added. The footer

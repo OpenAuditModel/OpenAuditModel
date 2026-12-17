@@ -32,5 +32,5 @@
   "not": "OpenAuditModel ist kein Speicher für Logs, keine Datenbank, kein SIEM, keine GRC-Plattform, keine Policy-Engine und kein Autorisierungssystem. Es ersetzt weder OpenTelemetry noch CloudEvents, ECS, OCSF, CADF oder OSCAL, sondern arbeitet mit ihnen zusammen.",
   "footerSource": "Quellcode, Spezifikation und Konformitätswerkzeuge:",
   "footerGenerated": "Diese Website wird aus dem Repository erzeugt. Es gibt keine Cookies.",
-  "footerStatistics": "Seitenstatistiken werden mit Matomo erhoben, das Orchesta auf einem eigenen Server in Deutschland betreibt. Es setzt kein Cookie und speichert nichts auf Ihrem Gerät. Ihre IP-Adresse wird um zwei Bytes gekürzt, Besuche werden nach 25 Monaten gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse zu wissen, welche Seiten gelesen werden."
+  "footerStatistics": "Seitenstatistiken werden mit Matomo erhoben, das Orchesta auf einem eigenen Server in Deutschland betreibt. Es setzt kein Cookie und speichert nichts auf Ihrem Gerät. Ihre vollständige IP-Adresse wird gespeichert, um Besucher zu unterscheiden und Land und Stadt anhand einer lokalen Datenbank zu schätzen; Besuche werden nach 25 Monaten gelöscht. Rechtsgrundlage ist unser berechtigtes Interesse zu wissen, welche Seiten gelesen werden."
 }

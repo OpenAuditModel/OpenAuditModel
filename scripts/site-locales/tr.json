@@ -32,5 +32,5 @@
   "not": "OpenAuditModel bir log depolama altyapısı, veritabanı, SIEM, GRC platformu, politika motoru ya da yetkilendirme sistemi değildir. OpenTelemetry, CloudEvents, ECS, OCSF, CADF ya da OSCAL'ın yerini almaz; onlarla birlikte çalışır.",
   "footerSource": "Kaynak kod, spesifikasyon ve uygunluk araçları:",
   "footerGenerated": "Bu site depodan üretilir. Çerez yoktur.",
-  "footerStatistics": "Sayfa istatistikleri, Orchesta'nın Almanya'daki kendi sunucusunda işlettiği Matomo ile sayılır. Çerez bırakmaz ve cihazınızda hiçbir şey saklamaz. IP adresiniz iki bayt kısaltılır, ziyaretler 25 ay sonra silinir. Hukuki dayanak, hangi sayfaların okunduğunu bilmekteki meşru menfaatimizdir."
+  "footerStatistics": "Sayfa istatistikleri, Orchesta'nın Almanya'daki kendi sunucusunda işlettiği Matomo ile sayılır. Çerez bırakmaz ve cihazınızda hiçbir şey saklamaz. IP adresiniz tam olarak saklanır; ziyaretçileri ayırt etmek ve yerel bir veri tabanından ülke ile şehri tahmin etmek için kullanılır. Ziyaretler 25 ay sonra silinir. Hukuki dayanak, hangi sayfaların okunduğunu bilmekteki meşru menfaatimizdir."
 }

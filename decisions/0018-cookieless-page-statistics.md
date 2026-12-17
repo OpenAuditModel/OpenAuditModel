@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted — 2026-12-17.
+Accepted — 2026-12-17. The IP-address handling is amended by [ADR 0019](0019-full-ip-address-in-page-statistics.md).
 
 Amends [ADR 0010](0010-official-domain-and-canonical-identifiers.md) decision 5, which describes the
 website as having "no analytics". The no-cookies part of that decision is unchanged.
